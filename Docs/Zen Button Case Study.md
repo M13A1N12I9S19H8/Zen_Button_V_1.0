@@ -159,6 +159,5 @@ Zen Button shipped as a working, polished desktop app that does exactly one thin
 - **Move quotes to an external file** so anyone can add their own without touching code, and remove the handful of duplicates.
 - **Optional gentle prompts**, such as a breathing animation or a user-set interval, strictly opt-in.
 - **Refactor into a class-based structure** to make the code easier to test and extend.
-- **Packaging**, such as a PyInstaller build with an installer, so non-developers can run it without Python.
 
 > *Sometimes, a small button can make a big difference.*
